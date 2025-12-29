@@ -1,16 +1,32 @@
-## Hi there 👋
+# Zihad 👋
 
-<!--
-**zeehadzeeshan/zeehadzeeshan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student focused on **Data Engineering** and **scalable backend systems**.  
+I build **React-based web apps**, **automation tools**, and **data-driven systems** with real-world use.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I’m building
+- Full-stack web applications (React + backend)
+- Automation tools that remove repetitive work
+- Data pipelines using APIs, SQL, and scripts
+
+## 📚 What I’m learning
+- ETL pipelines and data modeling
+- Backend scalability and system design
+- Writing clean, production-ready code
+
+## 🛠 Tech stack
+Python • SQL • PostgreSQL • MySQL • JavaScript • React • Git • Linux
+
+## 🎯 Career path
+**Data Engineering → Machine Learning Engineering**  
+Long-term skills over short-term trends.
+
+## 🌍 Goals
+- Ship systems that scale
+- Work remotely on meaningful products
+- Keep learning through real projects
+
+---
+
+📫 **Contact:** zeehadzeeshan@gmail.com
