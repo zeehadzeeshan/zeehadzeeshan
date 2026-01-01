@@ -1,4 +1,4 @@
-# Zihad 👋
+# Hi I'm Zihad 👋
 
 Software Engineering student focused on **Data Engineering** and **scalable backend systems**.  
 I build **React-based web apps**, **automation tools**, and **data-driven systems** with real-world use.
